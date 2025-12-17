@@ -28,15 +28,7 @@ let food = {
 
 let direction = "right";
 const blocks = {};
-let snake = [
-  { x: 1, y: 7 },
-  { x: 1, y: 8 },
-  { x: 1, y: 9 },
-  { x: 1, y: 10 },
-  { x: 1, y: 11 },
-  { x: 1, y: 12 },
-  { x: 1, y: 13 },
-];
+let snake = [{ x: 1, y: 7 }];
 
 for (let row = 0; row < rows; row++) {
   for (let col = 0; col < cols; col++) {
